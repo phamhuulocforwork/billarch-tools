@@ -1,0 +1,10 @@
+[Unit]
+Description=Check for Billarch updates 5 minutes after boot
+Requires=billarch-update-checker@%i.service
+
+[Timer]
+OnBootSec=5min
+Unit=billarch-update-checker@%i.service
+
+[Install]
+WantedBy=timers.target
